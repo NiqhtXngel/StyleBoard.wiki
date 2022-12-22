@@ -6,7 +6,7 @@ _**NOTICE! The scoreboard is currently in reverse which means you gotta use an e
 
 Example Board:
 
-`name: "&d&lStyleBoard"
+name: "&d&lStyleBoard"
 lines:
   - "&eCreated By NiqhtXngel"
   - "&7"
@@ -19,7 +19,7 @@ lines:
   - "&ewith examples given to it!"
   - "&6The plugin is completely open source!"
   - "&d"
- `
+ 
 
 Picture Of Example:
 
